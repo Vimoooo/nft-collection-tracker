@@ -39,7 +39,7 @@ def display_collection(data):
 
 
 def main():
-    if API_KEY == "YOUR_OPENSEA_API_KEY":
+    if API_KEY == "":
         raise ValueError(
             "Please add your OpenSea API key."
         )
